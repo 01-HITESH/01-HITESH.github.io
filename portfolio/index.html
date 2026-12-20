@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Portfolio of Hitesh M: full stack developer, UI/UX and AI agent builder."><meta name="theme-color" content="#0F172A"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E🏔️%3C/text%3E%3C/svg%3E"><title>Hitesh M · Portfolio</title>
+<style>
+:root{--p:0;--gold:#D97706;--cy:#38BDF8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 Georgia,"Iowan Old Style",serif;background:color-mix(in srgb,#F8FAFC calc((1 - var(--p))*100%),#0F172A);color:var(--fg);transition:color .4s}
+body[data-tone=light]{--fg:#334155;--card:rgba(255,255,255,.82);--line:rgba(51,65,85,.2);--ac:var(--gold)}
+body[data-tone=dark]{--fg:#F1F5F9;--card:rgba(30,41,59,.78);--line:rgba(241,245,249,.2);--ac:var(--cy)}
+.m{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;letter-spacing:.04em}
+nav{position:fixed;top:0;left:0;right:0;z-index:9;display:flex;gap:18px;align-items:center;padding:12px 5vw;background:var(--card);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav a{color:var(--fg);text-decoration:none}nav a:hover,a:focus-visible,button:focus-visible{color:var(--ac);outline:2px solid var(--ac);outline-offset:3px}
+nav b{margin-right:auto}button{font:inherit;color:var(--fg);background:none;border:1px solid var(--line);border-radius:8px;padding:4px 12px;cursor:pointer}
+#scene{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}#hud{position:fixed;left:16px;bottom:14px;z-index:5;font-size:.7rem;line-height:1.5;opacity:.85;background:var(--card);padding:6px 10px;border-radius:8px;border:1px solid var(--line)}@media(max-width:640px){#hud{display:none}}.cl{animation:drift ease-in-out infinite alternate}@keyframes drift{from{transform:translateX(-70px)}to{transform:translateX(90px)}}.pt{animation:fall linear infinite}@keyframes fall{to{transform:translate(-240px,960px) rotate(320deg)}}.bd{animation:fly linear infinite}@keyframes fly{from{transform:translate(var(--x),var(--y))}to{transform:translate(1900px,var(--y))}}.tw{animation:twk 4.5s ease-in-out infinite}@keyframes twk{50%{opacity:.25}}.sh{opacity:0;animation:shoot 14s linear infinite}@keyframes shoot{0%{transform:translate(1500px,60px);opacity:0}3%{opacity:1}11%{transform:translate(480px,560px);opacity:0}100%{opacity:0}}.bl{animation:blk 1.6s steps(2) infinite}@keyframes blk{50%{opacity:0}}#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--ac);z-index:10}nav a[aria-current]{color:var(--ac);border-bottom:2px solid var(--ac)}.hero>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;backdrop-filter:blur(10px)}.cta{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}.cta a{padding:8px 18px;border-radius:99px;border:1px solid var(--ac);color:var(--ac);text-decoration:none}.cta a:first-child{background:var(--ac);color:#0F172A}.stats{display:flex;gap:26px;flex-wrap:wrap}.stats b{display:block;font-size:1.6rem}#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--card);border:1px solid var(--ac);padding:8px 18px;border-radius:99px;opacity:0;transition:opacity .3s;z-index:11}#toast.on{opacity:1}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}@media(max-width:640px){.two{grid-template-columns:1fr}nav a{display:none}}
+main{position:relative;z-index:2}section{padding:96px 5vw;max-width:1000px;margin:auto}
+h1{font-size:clamp(2.6rem,8vw,5.2rem);line-height:1;margin:.2em 0}h2{font-size:1.9rem;margin:0 0 24px}
+.hero{min-height:100vh;max-width:none;padding-top:130px;position:relative;overflow:hidden}.hero>div{max-width:760px;margin:auto 5vw;position:relative;z-index:3}
+#fuji{position:absolute;left:0;bottom:0;width:100%;height:62%;z-index:1}#fuji g{will-change:transform}
+.badge{display:inline-block;border:1px solid var(--line);background:var(--card);padding:4px 12px;border-radius:99px;color:var(--ac)}
+.links a{margin-right:16px;color:var(--ac)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;backdrop-filter:blur(8px)}
+.about{display:grid;grid-template-columns:140px 1fr;gap:24px;align-items:start}.about img{width:140px;height:140px;border-radius:50%;border:2px solid var(--ac)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:1px 8px;margin:0 6px 6px 0;color:var(--ac)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.grid a.card{color:inherit;text-decoration:none;transition:transform .25s,box-shadow .25s}.grid a.card:hover,.grid a.card:focus-visible{transform:translateY(-6px);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+details.card{margin-bottom:12px}summary{cursor:pointer}summary span{color:var(--ac)}
+.car{display:flex;gap:12px;align-items:center;margin-top:14px}
+#orbit{position:relative;height:460px;touch-action:none;cursor:grab;user-select:none}
+#orbit button{position:absolute;transform:translate(-50%,-50%);background:var(--card);transition:opacity .4s}
+.tabs button[aria-pressed=true]{background:var(--ac);color:#0F172A;border-color:var(--ac)}
+footer{text-align:center;padding:60px 5vw;position:relative;z-index:2}
+@media(max-width:640px){.about{grid-template-columns:1fr}nav{gap:10px;font-size:.85rem}}
+@media(prefers-reduced-motion:reduce){.cl,.pt,.bd,.tw,.sh,.bl{animation:none}*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body data-tone="light">
+<nav><b id="nm"></b><a href="#about">About</a><a href="#projects">Projects</a><a href="#logs">Logs</a><a href="#experience">Experience</a><a href="#skills">Skills</a><button id="tg" aria-label="Toggle theme">Theme</button></nav>
+<svg id="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg><div id="hud" class="m" aria-hidden="true"></div>
+<main>
+<section class="hero" id="top"><div><span class="badge m" id="alt">ALTITUDE: 3,776m // ORBIT: ACTIVE</span><h1 id="h1"></h1><p class="m" id="role" style="color:var(--ac);margin:0 0 10px"></p><p id="tag" style="max-width:34ch;font-size:1.25rem"></p><div class="cta"><a href="#projects">View projects</a><a href="#contact">Get in touch</a></div><div class="stats m" id="stt"></div><p class="links" id="lk"></p></div></section>
+<section id="about"><h2>About</h2><div class="card about"><img id="av" alt="Hitesh M"><div id="ab"></div></div></section>
+<section id="projects"><h2>Projects</h2><div class="grid" id="pj"></div></section>
+<section id="logs"><h2>Mission logs</h2><div id="lg"></div></section>
+<section id="experience"><h2>Experience</h2><div class="card" id="ex"></div></section>
+<section id="skills"><h2>Skills</h2><div class="tabs" id="tb"></div><div class="card" id="orbit" style="margin-top:14px"></div></section>
+<section id="contact"><h2>Contact</h2><div class="card"><p id="ct"></p><div class="cta" id="cc"></div></div></section>
+</main><div id="bar"></div><div id="toast" class="m" role="status"></div><footer class="m" id="ft"></footer>
+<noscript>Please enable JavaScript to view this portfolio.</noscript><script src="data.js"></script><script src="scene.js"></script><script src="app.js"></script></body></html>
