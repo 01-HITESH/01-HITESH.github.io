@@ -17,7 +17,13 @@ window.DATA = {
     learning: ["Graph-based LLM orchestration", "Multi-agent state management", "UI micro-interactions"],
     education: { school: "Community Institute of Commerce and Management Studies, Bangalore", degree: "Bachelor of Computer Applications", years: "2023 – 2026", score: "CGPA 7.57" },
   },
-  status: "Sikshana Foundation",
+  pill: "Open to opportunities", // small green badge in the hero; edit or clear it
+  mission: { current: "WIE reporting app" }, // first waypoint on the Mission log path (learning items come from about.learning)
+  pillars: [ // "What I bring" cards
+    { title: "Design-minded", text: "Clean, user-centered interfaces. Wireframing and prototyping, responsive layouts and thoughtful UI micro-interactions.", color: "#22d3ee" },
+    { title: "Full stack", text: "End-to-end web apps with React and Next.js on the front, and Node.js, FastAPI or Django with PostgreSQL and MongoDB behind.", color: "#a78bfa" },
+    { title: "AI agents", text: "Agentic workflows with LangGraph and LangChain: tool calling, multi-agent state and live streaming responses.", color: "#fcd34d" },
+  ],
   projects: [ // add a project: copy a block. Leave url "" for private work.
     { name: "AETHER", stack: ["Python", "FastAPI", "SQLite", "Pillow", "NumPy", "JavaScript"], url: "https://github.com/01-HITESH/AETHER",
       desc: "AI-powered 3D interior redesign platform: a local-first web app that turns 2D room photos into interactive 360° AI-redesigned views.",
@@ -45,18 +51,17 @@ window.DATA = {
       "Optimised web application performance and resolved UI/UX issues to improve user management.",
       "Used Git-based version control and agile workflows to meet project deadlines." ] },
   ],
-  // category must match a tab name; a new name creates a new tab
+  // category = the card a skill appears in. A new category name creates a new card and filter tab.
   skills: [
-    { name: "Python", category: "Languages" }, { name: "JavaScript", category: "Languages" }, { name: "TypeScript", category: "Languages" },
-    { name: "HTML5", category: "Languages" }, { name: "CSS3", category: "Languages" },
-    { name: "FastAPI", category: "Web & Tools" }, { name: "Uvicorn", category: "Web & Tools" }, { name: "REST APIs", category: "Web & Tools" },
-    { name: "SQLite", category: "Web & Tools" }, { name: "Pillow", category: "Web & Tools" }, { name: "NumPy", category: "Web & Tools" },
-    { name: "Git/GitHub", category: "Web & Tools" }, { name: "Agile", category: "Web & Tools" }, { name: "Local-first apps", category: "Web & Tools" },
-    { name: "React", category: "Web & Tools" }, { name: "Next.js", category: "Web & Tools" }, { name: "Google Sheets", category: "Web & Tools" },
-    { name: "AI Agents", category: "AI & Agents" }, { name: "LangGraph", category: "AI & Agents" }, { name: "LangChain", category: "AI & Agents" },
-    { name: "Tool calling", category: "AI & Agents" }, { name: "Streaming chat", category: "AI & Agents" },
+    { name: "HTML5", category: "Frontend" }, { name: "CSS3", category: "Frontend" }, { name: "JavaScript", category: "Frontend" }, { name: "TypeScript", category: "Frontend" },
+    { name: "React", category: "Frontend" }, { name: "Next.js", category: "Frontend" }, { name: "Tailwind CSS", category: "Frontend" }, { name: "React Flow", category: "Frontend" },
+    { name: "Python", category: "Backend & data" }, { name: "FastAPI", category: "Backend & data" }, { name: "Node.js", category: "Backend & data" }, { name: "Express", category: "Backend & data" },
+    { name: "Django", category: "Backend & data" }, { name: "REST APIs", category: "Backend & data" }, { name: "SQLite", category: "Backend & data" }, { name: "PostgreSQL", category: "Backend & data" },
+    { name: "MongoDB", category: "Backend & data" }, { name: "Prisma", category: "Backend & data" }, { name: "Pillow", category: "Backend & data" }, { name: "NumPy", category: "Backend & data" }, { name: "Google Sheets", category: "Backend & data" },
+    { name: "AI Agents", category: "AI & agents" }, { name: "LangGraph", category: "AI & agents" }, { name: "LangChain", category: "AI & agents" }, { name: "Tool calling", category: "AI & agents" }, { name: "Streaming chat", category: "AI & agents" },
+    { name: "Figma", category: "Design & tooling" }, { name: "Wireframing", category: "Design & tooling" }, { name: "Git/GitHub", category: "Design & tooling" }, { name: "Docker", category: "Design & tooling" }, { name: "Postman", category: "Design & tooling" }, { name: "Agile", category: "Design & tooling" },
     { name: "Volunteer management", category: "Programmes" }, { name: "Onboarding", category: "Programmes" }, { name: "Workshop facilitation", category: "Programmes" },
     { name: "Stakeholder coordination", category: "Programmes" }, { name: "Impact reporting", category: "Programmes" }, { name: "Mentorship", category: "Programmes" },
-    // ADD MORE SKILLS HERE: { name: "Docker", category: "Web & Tools" },
+    // ADD MORE SKILLS HERE: { name: "Zod", category: "Backend & data" },
   ],
 };
