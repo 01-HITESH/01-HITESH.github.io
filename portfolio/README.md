@@ -1,11 +1,17 @@
 # Hitesh M portfolio
 
-Zero-backend site. Files: `index.html` (layout and styles), `app.js` (rendering), `scene.js` (space background), `icons.js` (brand logos), `fonts/` (Fredoka + Comic Neue), and **`data.js`, the only file you edit.**
+Zero-backend site. Files: `index.html` (layout and styles), `app.js` (rendering), `scene.js` (space background), `icons.js` (brand logos), `art.js` (all the illustrations), `fonts/` (Fredoka + Comic Neue), `resume/` (your PDF and Word resume), and **`data.js`, the only file you edit.**
 
 ## Update in seconds
 - **Project:** copy a `{ name, stack, desc, url }` block in `projects` (leave `url: ""` for private work).
 - **Log / experience slide:** copy a block in `logs` or `experience`.
 - **Skill:** add `{ name: "Zod", category: "Backend & data" }` to `skills`. A new category name creates a new card and filter tab. Known logos appear automatically.
+- **Illustrations:** project cards use `art` (room, chart, graph, code) and experience slides use `art` (people, laptop) in `data.js`. Edit or add drawings in `art.js`.
+- **Resume:** replace the two files in `resume/` (keep the same names) and the download buttons and preview update automatically.
+- **Intro:** a launch sequence plays on first visit each session (shortened on return visits, skippable with a click or key) and ends with a hyperspace star reveal. Tune its length with `MIN` at the bottom of `app.js`.
+- **Mountains:** the About and footer scenes come from `ART.range({...})` in `art.js` (options: `fuji`, `moon`, `aurora`, `tent`, `seed`).
+- **Pages:** each section is a full-screen page with snap scrolling, a page counter and a dot pager. The contact form opens the visitor's email app (no backend needed).
+- **Flip cards:** projects, "What I bring" and the resume card flip on hover (desktop) or tap (phone).
 - **Hero badge:** edit or clear `pill`. **Mission log:** `mission.current` plus `about.learning`.
 - Search `EDIT ME` in `data.js` to find every placeholder.
 

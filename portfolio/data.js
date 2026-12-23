@@ -2,6 +2,7 @@
 window.DATA = {
   name: "Hitesh M", handle: "@01-HITESH",
   role: "Volunteer Engagement Coordinator · Sikshana Foundation",
+  resume: { pdf: "resume/Hitesh_M_Resume.pdf", docx: "resume/Hitesh_M_Resume.docx", note: "1 page · PDF and Word" }, // replace the files in /resume to update
   tagline: "Building intelligent systems from the ground up—bridging Earth-bound craft with space-scale curiosity.",
   avatar: "https://github.com/01-HITESH.png",
   links: [ // keep order: [0] GitHub, [1] Email, [2] LinkedIn. Add more at the end.
@@ -25,14 +26,14 @@ window.DATA = {
     { title: "AI agents", text: "Agentic workflows with LangGraph and LangChain: tool calling, multi-agent state and live streaming responses.", color: "#fcd34d" },
   ],
   projects: [ // add a project: copy a block. Leave url "" for private work.
-    { name: "AETHER", stack: ["Python", "FastAPI", "SQLite", "Pillow", "NumPy", "JavaScript"], url: "https://github.com/01-HITESH/AETHER",
+    { name: "AETHER", art: "room", stack: ["Python", "FastAPI", "SQLite", "Pillow", "NumPy", "JavaScript"], url: "https://github.com/01-HITESH/AETHER",
       desc: "AI-powered 3D interior redesign platform: a local-first web app that turns 2D room photos into interactive 360° AI-redesigned views.",
       points: ["FastAPI + Uvicorn backend with a secured, normalized SQLite database", "Image pipeline: validation, processing with Pillow and NumPy, panorama stitching", "Responsive HTML/CSS/JS interface with joystick navigation, zoom and before/after views"] },
-    { name: "WIE Reporting App", stack: ["Web app", "Google Sheets", "Automation"], url: "",
+    { name: "WIE Reporting App", art: "chart", stack: ["Web app", "Google Sheets", "Automation"], url: "",
       desc: "Custom web application on a Google Sheets backend that streamlines session tracking, trainer reviews and student performance reporting for Sikshana's Women in Engineering programme. In progress." },
-    { name: "AI-Agent-", stack: ["TypeScript", "Next.js", "React Flow", "LangGraph"], url: "https://github.com/01-HITESH/AI-Agent-",
+    { name: "AI-Agent-", art: "graph", stack: ["TypeScript", "Next.js", "React Flow", "LangGraph"], url: "https://github.com/01-HITESH/AI-Agent-",
       desc: "A visual AI Agent Builder made from scratch: a node canvas, graph-based orchestration, custom tool integrations and live streaming chat." },
-    { name: "Projects", stack: ["TypeScript"], url: "https://github.com/01-HITESH/Projects", desc: "EDIT ME: Add a brief project description here." },
+    { name: "Projects", art: "code", stack: ["TypeScript"], url: "https://github.com/01-HITESH/Projects", desc: "EDIT ME: Add a brief project description here." },
   ],
   logs: [ // add a log: copy a block
     { id: "LOG-001", title: "WIE reporting automation", status: "IN PROGRESS", body: "Replacing manual spreadsheets with a web app on a Google Sheets backend for session tracking, trainer reviews and student performance reports. EDIT ME: add what changed for the team (time saved, fewer errors).", link: "" },
@@ -40,13 +41,13 @@ window.DATA = {
     { id: "LOG-003", title: "Visual AI Agent Builder", status: "IN PROGRESS", body: "A node-based canvas where agents, tools and flows are wired together visually, then run with live streaming chat. Stack: Next.js 16, React 19, React Flow, LangGraph.", link: "https://github.com/01-HITESH/AI-Agent-" },
   ],
   experience: [ // newest first. Add a slide: copy a block
-    { org: "Sikshana Foundation", role: "Volunteer Engagement Coordinator · Bengaluru, India", dates: "September 2026 – Present", points: [
+    { org: "Sikshana Foundation", art: "people", role: "Volunteer Engagement Coordinator · Bengaluru, India", dates: "September 2026 – Present", points: [
       "WIE reporting and web automation: developing a custom web app on a Google Sheets backend for session tracking, trainer reviews and student performance reporting.",
       "Volunteer lifecycle: lead recruitment, orientation, onboarding documentation and scheduling for educational volunteers across multiple school initiatives.",
       "Engagement and training: design and run volunteer workshops, mentorship programmes and recognition initiatives to improve retention and programme quality.",
       "Field coordination: work with programme teams, schools, colleges (SGEP and WIE), vendors and government stakeholders on smooth field deployments.",
       "Impact tracking: monitor participation, gather qualitative and quantitative feedback, and compile impact reports and event summaries for leadership and social media." ] },
-    { org: "Aspiron Khuze", role: "Junior Web Developer Intern", dates: "EDIT ME: add internship dates", points: [
+    { org: "Aspiron Khuze", art: "laptop", role: "Junior Web Developer Intern", dates: "EDIT ME: add internship dates", points: [
       "Built client-side features using HTML, CSS and Python frameworks.",
       "Optimised web application performance and resolved UI/UX issues to improve user management.",
       "Used Git-based version control and agile workflows to meet project deadlines." ] },
