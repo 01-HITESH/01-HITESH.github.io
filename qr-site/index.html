@@ -13,10 +13,10 @@
 <path class="aurora" stroke="#3dffb0" d="M-50 150Q150 40 350 140T850 90"/><path class="aurora" stroke="#b77bff" d="M-50 220Q220 100 430 200T850 160" style="animation-delay:-4s"/>
 <path class="star" d="M650 60l40-24"/><path class="star" d="M380 40l40-24" style="animation-delay:3s"/>
 <g class="bird"><path class="wing" d="M0 200q10-10 20 0q10-10 20 0"/><path class="wing" d="M50 225q7-7 14 0q7-7 14 0" style="animation-delay:-.3s"/></g>
-<circle class="glow" cx="590" cy="170" r="70" opacity=".22"/><circle class="glow" cx="590" cy="170" r="34"/><circle class="crater" cx="578" cy="162" r="8"/><circle class="crater" cx="602" cy="184" r="5"/>
-<path d="M-20 450L150 210L270 370L420 150L580 380L670 260L830 450V600H-20Z" fill="var(--far)"/>
-<path d="M150 210L108 269L133 260L150 280L169 258L193 267ZM420 150L371 222L400 212L420 240L442 213L472 225ZM670 260L636 299L656 294L670 310L687 292L710 307Z" fill="#fff"/>
-<path d="M150 210L190 330L170 450H330L270 370ZM420 150L455 300L430 450H640L580 380ZM670 260L700 360L690 450H830Z" fill="#001a33" opacity=".22"/>
+<circle class="glow" cx="700" cy="130" r="70" opacity=".22"/><circle class="glow" cx="700" cy="130" r="34"/><circle class="crater" cx="578" cy="162" r="8"/><circle class="crater" cx="602" cy="184" r="5"/>
+<path class="flat" d="M-20 450L150 210L270 370L420 150L580 380L670 260L830 450V600H-20Z" fill="var(--far)"/>
+<path class="flat" d="M150 210L108 269L133 260L150 280L169 258L193 267ZM420 150L371 222L400 212L420 240L442 213L472 225ZM670 260L636 299L656 294L670 310L687 292L710 307Z" fill="#fff"/>
+<path class="flat" d="M150 210L190 330L170 450H330L270 370ZM420 150L455 300L430 450H640L580 380ZM670 260L700 360L690 450H830Z" fill="#001a33" opacity=".22"/>
 <defs><linearGradient id="haze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <path id="pine" d="M0-110L30-60H16L42-20H24L52 26H7V50H-7V26H-52L-24-20H-42L-16-60H-30Z"/></defs>
 <path d="M0 440Q200 390 400 450T800 430V600H0Z" fill="var(--mid)"/>
@@ -29,10 +29,11 @@
 <g class="jungle" fill="#3da35a"><g class="vine"><ellipse cx="240" cy="55" rx="20" ry="9"/><ellipse cx="230" cy="145" rx="10" ry="20"/></g><g class="vine"><ellipse cx="540" cy="50" rx="20" ry="9"/><ellipse cx="565" cy="115" rx="10" ry="20"/></g></g>
 <g class="jungle"><circle class="fly" cx="130" cy="380" r="4"/><circle class="fly" cx="330" cy="500" r="3" style="animation-delay:-2s"/><circle class="fly" cx="480" cy="420" r="4" style="animation-delay:-4s"/><circle class="fly" cx="690" cy="360" r="3" style="animation-delay:-5s"/></g>
 </svg>
-<div class="door l"></div><div class="door r"></div><div class="intro" aria-hidden="true">▦ Linkblock</div>
-<div id="roam"><svg id="pet" viewBox="0 0 200 150" role="img"></svg></div>
+<div id="loader"><div class="tiles"><i style="animation-delay:0.00s"></i><i style="animation-delay:0.12s"></i><i style="animation-delay:0.24s"></i><i style="animation-delay:0.36s"></i><i style="animation-delay:0.12s"></i><i style="animation-delay:0.24s"></i><i style="animation-delay:0.36s"></i><i style="animation-delay:0.48s"></i><i style="animation-delay:0.24s"></i><i style="animation-delay:0.36s"></i><i style="animation-delay:0.48s"></i><i style="animation-delay:0.60s"></i><i style="animation-delay:0.36s"></i><i style="animation-delay:0.48s"></i><i style="animation-delay:0.60s"></i><i style="animation-delay:0.72s"></i></div><strong><b style="animation-delay:0.00s">L</b><b style="animation-delay:0.07s">i</b><b style="animation-delay:0.14s">n</b><b style="animation-delay:0.21s">k</b><b style="animation-delay:0.28s">b</b><b style="animation-delay:0.35s">l</b><b style="animation-delay:0.42s">o</b><b style="animation-delay:0.49s">c</b><b style="animation-delay:0.56s">k</b></strong><div class="track"><div id="bar"></div></div><p id="step">Loading…</p></div>
+<div id="roam"><svg id="pet" viewBox="0 0 200 155" role="img"></svg></div>
+<div id="acts" role="group" aria-label="Play with your mascot"><button data-a="eat">🍎 Feed</button><button data-a="drink">💧 Drink</button><button data-a="play">⚽ Play</button><button data-a="trick">✨ Trick</button><button id="rain" aria-pressed="false">🌧️ Rain</button></div>
 <main>
-<nav><strong>▦ Linkblock</strong><span class="toggles"><button id="time"></button> <button id="theme"></button></span></nav>
+<nav><strong>▦ Linkblock</strong><span class="toggles"><button id="motion"></button> <button id="sound">🔈 Sound off</button> <button id="time"></button> <button id="theme"></button></span></nav>
 <header><div><h1>Turn any link into a QR code.</h1><p>Websites, email, phone, payment and app links. Created in your browser, ready to download.</p></div>
 
 <label class="pick">Mascot <select id="animals"></select></label></header>
@@ -55,6 +56,7 @@
 </section>
 </main>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
 <script src="script.js"></script>
 </body>
