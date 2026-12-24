@@ -26,7 +26,18 @@ window.DATA = {
     { title: "AI agents", text: "Agentic workflows with LangGraph and LangChain: tool calling, multi-agent state and live streaming responses.", color: "#fcd34d" },
   ],
   projects: [ // add a project: copy a block. Leave url "" for private work.
-    { name: "AETHER", art: "room", stack: ["Python", "FastAPI", "SQLite", "Pillow", "NumPy", "JavaScript"], url: "https://github.com/01-HITESH/AETHER",
+    { name: "AETHER", art: "room",
+    cover: "img/aether/1-home.webp", // screenshots: add { src, thumb, title, text } to show a gallery on a project
+    shots: [
+      { src: "img/aether/1-home.webp", thumb: "img/aether/1-home-t.webp", title: "Landing page", text: "Hero with the four-step flow: Upload Room, Choose Style, AI Generate, Explore 3D." },
+      { src: "img/aether/2-login.webp", thumb: "img/aether/2-login-t.webp", title: "Sign in", text: "Split-screen login with email and password, plus Google sign-in." },
+      { src: "img/aether/3-upload.webp", thumb: "img/aether/3-upload-t.webp", title: "Step 1 · Upload room", text: "Image upload with guidelines for lighting, framing and resolution, and a room-type picker." },
+      { src: "img/aether/4-style.webp", thumb: "img/aether/4-style-t.webp", title: "Step 2 · Choose a style", text: "A gallery of interior styles such as Modern, Minimalist, Luxury, Scandinavian and Japanese Zen." },
+      { src: "img/aether/5-requirements.webp", thumb: "img/aether/5-requirements-t.webp", title: "Step 3 · Requirements", text: "Colour palette, budget range, and AI suggestions for materials and colour harmony." },
+      { src: "img/aether/6-results.webp", thumb: "img/aether/6-results-t.webp", title: "Results", text: "Before and after slider, AI insights, recommended materials and suggested furniture." },
+      { src: "img/aether/7-walkthrough.webp", thumb: "img/aether/7-walkthrough-t.webp", title: "Interactive 3D walkthrough", text: "Scene navigator, material palette, navigation tools, and share, export and save actions." },
+      { src: "img/aether/8-dashboard.webp", thumb: "img/aether/8-dashboard-t.webp", title: "Dashboard", text: "Project stats for designs, styles, 3D models and walkthroughs, with recent projects." },
+    ], stack: ["Python", "FastAPI", "SQLite", "Pillow", "NumPy", "JavaScript"], url: "https://github.com/01-HITESH/AETHER",
       desc: "AI-powered 3D interior redesign platform: a local-first web app that turns 2D room photos into interactive 360° AI-redesigned views.",
       points: ["FastAPI + Uvicorn backend with a secured, normalized SQLite database", "Image pipeline: validation, processing with Pillow and NumPy, panorama stitching", "Responsive HTML/CSS/JS interface with joystick navigation, zoom and before/after views"] },
     { name: "WIE Reporting App", art: "chart", stack: ["Web app", "Google Sheets", "Automation"], url: "",

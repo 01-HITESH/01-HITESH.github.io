@@ -1,0 +1,6 @@
+PyQt6
+pynput
+pyperclip
+google-genai
+python-dotenv
+qrcode[pil]

@@ -7,6 +7,7 @@ Zero-backend site. Files: `index.html` (layout and styles), `app.js` (rendering)
 - **Log / experience slide:** copy a block in `logs` or `experience`.
 - **Skill:** add `{ name: "Zod", category: "Backend & data" }` to `skills`. A new category name creates a new card and filter tab. Known logos appear automatically.
 - **Illustrations:** project cards use `art` (room, chart, graph, code) and experience slides use `art` (people, laptop) in `data.js`. Edit or add drawings in `art.js`.
+- **Project screenshots:** put images in `img/<project>/` and add `cover` plus a `shots: [{ src, thumb, title, text }]` list to a project in `data.js`. The card then shows the cover and opens a full-screen gallery (arrow keys, swipe and thumbnails work).
 - **Resume:** replace the two files in `resume/` (keep the same names) and the download buttons and preview update automatically.
 - **Intro:** a launch sequence plays on first visit each session (shortened on return visits, skippable with a click or key) and ends with a hyperspace star reveal. Tune its length with `MIN` at the bottom of `app.js`.
 - **Mountains:** the About and footer scenes come from `ART.range({...})` in `art.js` (options: `fuji`, `moon`, `aurora`, `tent`, `seed`).
