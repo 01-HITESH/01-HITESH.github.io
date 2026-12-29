@@ -50,6 +50,18 @@ window.DATA = {
       name: "AI-Agent-", art: "graph", stack: ["TypeScript", "Next.js", "React Flow", "LangGraph"], url: "https://github.com/01-HITESH/AI-Agent-",
       desc: "A visual AI Agent Builder made from scratch: a node canvas, graph-based orchestration, custom tool integrations and live streaming chat."
     },
+    { name: "Linkblock QR", art: "code",
+    cover: "img/linkblock/1-home.webp",
+    shots: [
+      { src: "img/linkblock/1-home.webp", thumb: "img/linkblock/1-home-t.webp", title: "Snow theme", text: "Paste a web link, then pick a color and dot style. The penguin mascot roams the scene." },
+      { src: "img/linkblock/2-qr.webp", thumb: "img/linkblock/2-qr-t.webp", title: "QR code ready", text: "The generated code with the link underneath and a PNG download button." },
+      { src: "img/linkblock/3-jungle.webp", thumb: "img/linkblock/3-jungle-t.webp", title: "Jungle theme", text: "3D forest and mountains with hanging vines and the lion mascot." },
+      { src: "img/linkblock/4-night.webp", thumb: "img/linkblock/4-night-t.webp", title: "Night mode and dot style", text: "A Berry-colored dotted QR code in the jungle at night." },
+      { src: "img/linkblock/5-snow-night.webp", thumb: "img/linkblock/5-snow-night-t.webp", title: "Snow at night", text: "Night palette with falling snow and the polar bear mascot." },
+    ], stack: ["JavaScript", "Three.js", "Web Audio", "HTML", "CSS"], url: "https://github.com/01-HITESH/01-HITESH.github.io/tree/main/qr-site",
+      live: "https://01-hitesh.github.io/qr-site/", // shows an "Open live app" button
+      desc: "Turns a pasted link into a downloadable QR code, right in the browser.",
+      points: ["Five colors, square or dot styles", "3D snow and jungle scenes built with Three.js"] },
     { name: "Projects", art: "code", stack: ["TypeScript"], url: "https://github.com/01-HITESH/Projects", desc: "EDIT ME: Add a brief project description here." },
   ],
   logs: [ // add a log: copy a block

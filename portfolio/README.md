@@ -8,11 +8,13 @@ Zero-backend site. Files: `index.html` (layout and styles), `app.js` (rendering)
 - **Skill:** add `{ name: "Zod", category: "Backend & data" }` to `skills`. A new category name creates a new card and filter tab. Known logos appear automatically.
 - **Illustrations:** project cards use `art` (room, chart, graph, code) and experience slides use `art` (people, laptop) in `data.js`. Edit or add drawings in `art.js`.
 - **Project screenshots:** put images in `img/<project>/` and add `cover` plus a `shots: [{ src, thumb, title, text }]` list to a project in `data.js`. The card then shows the cover and opens a full-screen gallery (arrow keys, swipe and thumbnails work).
+- **Live link:** add `live: "https://..."` to a project to show an "Open live app" button.
+- **Resume viewer:** "View resume" opens a full-screen viewer (zoom, download, close). It loads pdf.js from cdnjs and falls back to the browser's own PDF view.
 - **Resume:** replace the two files in `resume/` (keep the same names) and the download buttons and preview update automatically.
 - **Intro:** a launch sequence plays on first visit each session (shortened on return visits, skippable with a click or key) and ends with a hyperspace star reveal. Tune its length with `MIN` at the bottom of `app.js`.
 - **Mountains:** the About and footer scenes come from `ART.range({...})` in `art.js` (options: `fuji`, `moon`, `aurora`, `tent`, `seed`).
 - **Pages:** each section is a full-screen page with snap scrolling, a page counter and a dot pager. The contact form opens the visitor's email app (no backend needed).
-- **Flip cards:** projects, "What I bring" and the resume card flip on hover (desktop) or tap (phone).
+- **Flip cards:** projects and "What I bring" flip on hover (desktop) or tap (phone).
 - **Hero badge:** edit or clear `pill`. **Mission log:** `mission.current` plus `about.learning`.
 - Search `EDIT ME` in `data.js` to find every placeholder.
 

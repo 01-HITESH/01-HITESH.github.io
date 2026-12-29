@@ -1787,6 +1787,29 @@
                 stroke-dashoffset: -20
             }
         }
+        .rc { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center }
+        .rthumb { position: relative; width: 100%; padding: 0; background: none; border: 1px solid var(--ln); border-radius: 14px; cursor: zoom-in; overflow: hidden; transition: transform .25s, border-color .25s }
+        .rthumb svg { display: block; width: 100% }
+        .rthumb span { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); white-space: nowrap; padding: 4px 14px; border-radius: 99px; background: rgba(6, 9, 22, .85); color: var(--fg); font: 600 .85rem Fredoka, sans-serif }
+        .rthumb:hover { transform: translateY(-4px); border-color: var(--cy) }
+        .rc .btn { cursor: pointer }
+        .rnote { margin: 0; color: var(--dim); font-size: .9rem }
+        .rdl { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center }
+        .rv-box { position: fixed; inset: 0; z-index: 120; display: flex; flex-direction: column; background: rgba(3, 5, 14, .94); animation: lbf .35s }
+        .rv-box[hidden], #rvzb[hidden] { display: none }
+        .rvbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px 4vw; border-bottom: 1px solid var(--ln); background: #0b0f1e }
+        .rvbar b { margin-right: auto; color: var(--fg); font: 600 1.2rem Fredoka, sans-serif }
+        .rvbar .btn { cursor: pointer; padding: 5px 14px; font-size: .92rem }
+        #rvzb { display: flex; gap: 6px }
+        #rvz { min-width: 68px }
+        .rvbar .rvx { background: #f87171; border-color: #f87171; color: #1a0508 }
+        .rvs { flex: 1; overflow: auto; padding: 16px; display: flex; flex-direction: column; gap: 16px; overscroll-behavior: contain }
+        .rvs canvas { display: block; flex: none; background: #fff; border-radius: 6px; box-shadow: 0 20px 60px rgba(0, 0, 0, .6) }
+        .rvs canvas { align-self: safe center }
+        .rvs iframe { flex: 1; width: min(900px, 100%); margin: auto; border: 0; background: #fff }
+        .rvm { margin: auto; color: var(--fg) }
+        .rvfoot { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 16px; padding: 10px; color: var(--dim); font-size: .85rem }
+        .rvfoot .btn { cursor: pointer; padding: 5px 18px }
     </style>
 </head>
 
@@ -1992,6 +2015,14 @@
             <p id="lbc"></p>
         </div>
         <div class="ths" id="lbth"></div>
+    </div>
+    <div class="rv-box" id="rv" hidden role="dialog" aria-modal="true" aria-label="Resume viewer">
+        <div class="rvbar"><b>Resume</b>
+            <span id="rvzb" hidden><button class="btn" id="rvm" type="button" aria-label="Zoom out">−</button><button class="btn" id="rvz" type="button" title="Fit to width">100%</button><button class="btn" id="rvp" type="button" aria-label="Zoom in">+</button></span>
+            <a class="btn" id="rvd" download>↓ PDF</a><a class="btn" id="rvw" download>↓ Word</a><a class="btn" id="rvo" target="_blank" rel="noopener">New tab ↗</a>
+            <button class="btn rvx" id="rvx" type="button">✕ Close</button></div>
+        <div class="rvs" id="rvs"></div>
+        <div class="rvfoot"><button class="btn" id="rvx2" type="button">← Back to portfolio</button><span>or press Esc</span></div>
     </div>
     <div id="toast" role="status"></div>
     <script src="data.js"></script>

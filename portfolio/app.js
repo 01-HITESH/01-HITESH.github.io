@@ -14,7 +14,7 @@ $("ab").innerHTML = `<p class="lab" style="margin-top:0">${E(A.affiliation)}</p>
 $("avw").insertAdjacentHTML("beforeend", ART.ring);
 const gl = ["M4 18 18 4M6 6l12 12", "M12 3 3 8l9 5 9-5zM3 13l9 5 9-5", "M12 4 4 19h16zM12 4v0"];
 $("pi").innerHTML = D.pillars.map((p, i) => `<div class="fc s" tabindex="0" role="button" aria-label="${E(p.title)}, press to flip"><div class="in"><div class="f"><div class="ps"><i style="background:${p.color}22"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="${p.color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${gl[i % 3]}"/></svg></i><h3>${E(p.title)}</h3></div><span class="hint">Flip ↻</span></div><div class="b"><p style="margin:0;font-size:.95rem">${E(p.text)}</p></div></div></div>`).join("");
-$("pj").innerHTML = D.projects.map((p, pi) => `<div class="fc" tabindex="0" role="button" aria-label="${E(p.name)} project, press to flip"><div class="in"><div class="f">${p.cover ? `<div class="pa sh"><img src="${E(p.cover)}" alt="${E(p.name)} home screen" loading="lazy" decoding="async"><button class="btn gb" data-g="${pi}" type="button">View ${p.shots.length} screens →</button></div>` : `<div class="pa">${ART[p.art] || ""}</div>`}<h3 style="margin:0 0 10px;font-size:1.4rem">${E(p.name)}</h3><div>${p.stack.map(s => `<span class="tag">${E(s)}</span>`).join("")}</div><span class="hint">Flip ↻</span></div><div class="b"><h3 style="margin:0 0 8px;font-size:1.3rem">${E(p.name)}</h3><p style="margin:0 0 8px;font-size:.95rem">${E(p.desc)}</p>${p.points ? `<ul style="padding-left:18px;margin:0 0 8px;font-size:.88rem;color:var(--mu)">${p.points.map(x => `<li>${E(x)}</li>`).join("")}</ul>` : ""}${p.shots ? `<button class="btn" data-g="${pi}" type="button" style="margin:4px 8px 0 0;padding:7px 18px">Screenshots</button>` : ""}${p.url ? `<a class="btn p" href="${E(p.url)}" style="display:inline-block;padding:7px 18px">View on GitHub →</a>` : '<p style="margin:6px 0 0;color:var(--cy)">Private / in-house</p>'}</div></div></div>`).join("");
+$("pj").innerHTML = D.projects.map((p, pi) => `<div class="fc" tabindex="0" role="button" aria-label="${E(p.name)} project, press to flip"><div class="in"><div class="f">${p.cover ? `<div class="pa sh"><img src="${E(p.cover)}" alt="${E(p.name)} home screen" loading="lazy" decoding="async"><button class="btn gb" data-g="${pi}" type="button">View ${p.shots.length} screens →</button></div>` : `<div class="pa">${ART[p.art] || ""}</div>`}<h3 style="margin:0 0 10px;font-size:1.4rem">${E(p.name)}</h3><div>${p.stack.map(s => `<span class="tag">${E(s)}</span>`).join("")}</div><span class="hint">Flip ↻</span></div><div class="b"><h3 style="margin:0 0 8px;font-size:1.3rem">${E(p.name)}</h3><p style="margin:0 0 8px;font-size:.95rem">${E(p.desc)}</p>${p.points ? `<ul style="padding-left:18px;margin:0 0 8px;font-size:.88rem;color:var(--mu)">${p.points.map(x => `<li>${E(x)}</li>`).join("")}</ul>` : ""}${p.shots ? `<button class="btn" data-g="${pi}" type="button" style="margin:4px 8px 0 0;padding:7px 18px">Screenshots</button>` : ""}${p.live ? `<a class="btn p" href="${E(p.live)}" target="_blank" rel="noopener" style="display:inline-block;margin:4px 8px 0 0;padding:7px 18px">Open live app ↗</a>` : ""}${p.url ? `<a class="btn${p.live ? "" : " p"}" href="${E(p.url)}" style="display:inline-block;padding:7px 18px">View on GitHub →</a>` : '<p style="margin:6px 0 0;color:var(--cy)">Private / in-house</p>'}</div></div></div>`).join("");
 // stack: filter tabs + category cards
 const cats = [...new Set(D.skills.map(s => s.category))];
 $("sg").innerHTML = cats.map((c, i) => `<div class="card sk" data-c="${E(c)}"><h3 style="display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:1.1rem"><i style="width:4px;height:18px;border-radius:2px;background:${COL[i % 6]}"></i>${E(c)}</h3>${D.skills.filter(s => s.category === c).map(s => chip(s.name)).join("")}</div>`).join("");
@@ -30,9 +30,59 @@ function go(d) { const c = $("ex"); c.classList.remove("fi"); c.classList.add("f
 document.addEventListener("keydown", e => { if (document.body.classList.contains("lbo")) return; const k = e.key === "ArrowRight" ? "nx" : e.key === "ArrowLeft" ? "pv" : null; if (k && $(k)) $(k).click() });
 // resume
 const RS = D.resume; $("hr").href = RS.pdf;
-$("rs").innerHTML = `<div class="fc r" tabindex="0" role="button" aria-label="Resume card, press to flip"><div class="in"><div class="f" style="text-align:center">${ART.resume}<h3 style="margin:6px 0 2px;font-size:1.5rem">Resume</h3><p style="margin:0;color:var(--dim);font-size:.9rem">${E(RS.note)}</p><span class="hint">Flip ↻</span></div><div class="b" style="display:flex;flex-direction:column;gap:12px;justify-content:center"><h3 style="margin:0 0 4px;font-size:1.3rem">Take it with you</h3><a class="btn p" href="${E(RS.pdf)}" download style="text-align:center">Download PDF</a><a class="btn" href="${E(RS.docx)}" download style="text-align:center">Download DOCX</a><button class="btn" id="rp">Preview here</button></div></div></div>
-<div class="card"><p class="lab" style="margin-top:0">At a glance</p><ul><li><b style="color:var(--fg)">Education:</b> ${E(ed.degree)}, ${E(ed.years)} · ${E(ed.score)}</li><li><b style="color:var(--fg)">Experience:</b> ${ex.map(e => E(e.role.split(" · ")[0]) + " at " + E(e.org)).join("; ")}</li><li><b style="color:var(--fg)">Projects:</b> ${D.projects.slice(0, 3).map(p => E(p.name)).join(", ")}</li></ul><p class="lab">Core skills</p>${D.skills.slice(0, 9).map(s => chip(s.name)).join("")}</div><div class="pv" id="pvw"><iframe title="Resume preview" id="rf"></iframe></div>`;
-$("rp").onclick = e => { const w = $("pvw"), on = w.classList.toggle("on"); if (on && !$("rf").getAttribute("src")) $("rf").src = RS.pdf + "#view=FitH"; e.target.textContent = on ? "Hide preview" : "Preview here"; if (on) w.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "center" }) };
+$("rs").innerHTML = `<div class="card rc"><button class="rthumb" type="button" data-rv aria-label="View resume full screen">${ART.resume}<span>Click to view</span></button><p class="rnote">${E(RS.note)}</p><button class="btn p" type="button" data-rv>View resume</button><div class="rdl"><a class="btn" href="${E(RS.pdf)}" download>↓ PDF</a><a class="btn" href="${E(RS.docx)}" download>↓ Word</a></div></div>
+<div class="card"><p class="lab" style="margin-top:0">At a glance</p><ul><li><b style="color:var(--fg)">Education:</b> ${E(ed.degree)}, ${E(ed.years)} · ${E(ed.score)}</li><li><b style="color:var(--fg)">Experience:</b> ${ex.map(e => E(e.role.split(" · ")[0]) + " at " + E(e.org)).join("; ")}</li><li><b style="color:var(--fg)">Projects:</b> ${D.projects.slice(0, 3).map(p => E(p.name)).join(", ")}</li></ul><p class="lab">Core skills</p>${D.skills.slice(0, 9).map(s => chip(s.name)).join("")}</div>`;
+// full-screen resume viewer. Close with the buttons, Esc, a click outside the page, or the browser's Back button.
+const RV = $("rv"), RVS = $("rvs"), PJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/";
+let pdfDoc = null, pdfJob = null, zoom = 1, drawNo = 0, rvLast = null;
+$("rvd").href = RS.pdf; $("rvw").href = RS.docx; $("rvo").href = RS.pdf;
+function loadPdf() {
+    return pdfJob || (pdfJob = new Promise((ok, no) => {
+        const s = document.createElement("script"), t = setTimeout(no, 8000);
+        s.src = PJS + "pdf.min.js"; s.onload = () => { clearTimeout(t); ok() }; s.onerror = no; document.head.append(s);
+    }).then(() => { pdfjsLib.GlobalWorkerOptions.workerSrc = PJS + "pdf.worker.min.js"; return pdfjsLib.getDocument({ url: RS.pdf, isEvalSupported: false }).promise })
+        .then(d => pdfDoc = d));
+}
+async function drawResume() {
+    const no = ++drawNo, base = Math.min(820, RVS.clientWidth - 32), dpr = Math.min(devicePixelRatio || 1, 2), pages = [];
+    for (let n = 1; n <= pdfDoc.numPages; n++) {
+        const pg = await pdfDoc.getPage(n), w = base * zoom, vp = pg.getViewport({ scale: w / pg.getViewport({ scale: 1 }).width * dpr }), cv = document.createElement("canvas");
+        cv.width = vp.width; cv.height = vp.height; cv.style.width = w + "px"; cv.setAttribute("aria-label", "Resume page " + n);
+        await pg.render({ canvasContext: cv.getContext("2d"), viewport: vp }).promise;
+        if (no !== drawNo) return; pages.push(cv);
+    }
+    RVS.replaceChildren(...pages);
+}
+function setZoom(z) {
+    if (!pdfDoc) return;
+    zoom = Math.min(2.5, Math.max(.5, z)); $("rvz").textContent = Math.round(zoom * 100) + "%"; drawResume();
+}
+function rvOpen() {
+    rvLast = document.activeElement; RV.hidden = false; document.body.classList.add("lbo"); history.pushState({ rv: 1 }, ""); $("rvx").focus();
+    if (pdfDoc) return setZoom(1);
+    RVS.innerHTML = '<p class="rvm">Loading resume…</p>';
+    loadPdf().then(() => { $("rvzb").hidden = false; setZoom(1) }, () => {
+        pdfJob = null; $("rvzb").hidden = true; RVS.innerHTML = `<iframe title="Resume" src="${E(RS.pdf)}#view=FitH"></iframe>`;
+    });
+}
+function rvHide() { if (RV.hidden) return; RV.hidden = true; document.body.classList.remove("lbo"); if (rvLast && rvLast.focus) rvLast.focus({ preventScroll: true }) }
+function rvClose() { const pushed = history.state && history.state.rv; rvHide(); if (pushed) history.back() }
+addEventListener("popstate", rvHide);
+document.addEventListener("click", e => { if (e.target.closest("[data-rv]")) rvOpen() });
+$("rvx").onclick = $("rvx2").onclick = rvClose;
+$("rvm").onclick = () => setZoom(zoom - .25); $("rvp").onclick = () => setZoom(zoom + .25); $("rvz").onclick = () => setZoom(1);
+RVS.addEventListener("click", e => { if (e.target === RVS) rvClose() });
+RVS.addEventListener("dblclick", e => { if (e.target.tagName === "CANVAS") setZoom(zoom > 1 ? 1 : 1.75) });
+document.addEventListener("keydown", e => {
+    if (RV.hidden) return;
+    if (e.key === "Escape") rvClose();
+    else if (e.key === "+" || e.key === "=") setZoom(zoom + .25);
+    else if (e.key === "-") setZoom(zoom - .25);
+    else if (e.key === "Tab") {
+        const f = [...RV.querySelectorAll("a,button")].filter(x => x.offsetParent), i = f.indexOf(document.activeElement);
+        e.preventDefault(); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+    }
+});
 // flip cards: tap/click or Enter/Space
 document.addEventListener("click", e => { const c = e.target.closest(".fc"); if (c && !e.target.closest("a,button")) c.classList.toggle("flip") });
 document.addEventListener("keydown", e => { const c = e.target.closest && e.target.closest(".fc"); if (c && e.target === c && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); c.classList.toggle("flip") } });
